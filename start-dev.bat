@@ -1,0 +1,3 @@
+@echo off
+echo Starting MugVerse development server...
+npm run dev

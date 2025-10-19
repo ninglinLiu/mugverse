@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Brew Your Moment",
+    "subtitle": "Designer coffee mugs inspired by global aesthetics. Handcrafted with intention.",
+    "shopNow": "Shop Now",
+    "exploreCollection": "Explore Collection"
+  },
+  "footer": {
+    "allRightsReserved": "All rights reserved.",
+    "tagline": "Brew your moment.",
+    "description": "Designer coffee mugs inspired by global aesthetics.",
+    "quickLinks": "Quick Links",
+    "shopAll": "Shop All",
+    "ourStory": "Our Story",
+    "customerService": "Customer Service",
+    "shippingInfo": "Shipping Info",
+    "returns": "Returns",
+    "faq": "FAQ",
+    "stayConnected": "Stay Connected",
+    "newsletter": "Join our community for updates and inspiration."
+  },
+  "shop": {
+    "title": "Shop All Mugs",
+    "subtitle": "Explore our full collection of designer mugs from around the world.",
+    "filters": "Filters",
+    "material": "Material",
+    "color": "Color",
+    "origin": "Origin",
+    "resetFilters": "Reset Filters",
+    "showing": "Showing",
+    "products": "products",
+    "product": "product",
+    "sortBy": "Sort by",
+    "mostPopular": "Most Popular",
+    "newArrivals": "New Arrivals",
+    "priceLowHigh": "Price: Low to High",
+    "priceHighLow": "Price: High to Low",
+    "noProducts": "No products found",
+    "tryAdjusting": "Try adjusting your filters"
+  },
+  "product": {
+    "madeIn": "Made in",
+    "newArrival": "New Arrival",
+    "specifications": "Specifications",
+    "material": "Material",
+    "capacity": "Capacity",
+    "color": "Color",
+    "quantity": "Quantity",
+    "addToCart": "Add to Cart",
+    "checkoutNow": "Checkout Now",
+    "freeShipping": "Free Shipping",
+    "ordersOver": "Orders over $50",
+    "securePayment": "Secure Payment",
+    "protected": "100% protected",
+    "easyReturns": "Easy Returns",
+    "dayPolicy": "30-day policy",
+    "youMayLike": "You May Also Like"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "Celebrating the art of coffee and the beauty of cross-cultural design",
+    "mission": "Brew Your Moment",
+    "whatWeBelieve": "What We Believe",
+    "handcraftedExcellence": "Handcrafted Excellence",
+    "ourJourney": "Our Journey",
+    "joinCommunity": "Join Our Community",
+    "exploreCollection": "Explore Our Collection"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have a question or want to learn more about our collection? We'd love to hear from you.",
+    "sendMessage": "Send Us a Message",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "thankYou": "Thank You!",
+    "getBack": "We'll get back to you soon.",
+    "contactInfo": "Contact Information",
+    "headquarters": "Headquarters",
+    "followUs": "Follow Us",
+    "businessHours": "Business Hours"
+  },
+  "blog": {
+    "title": "Coffee Culture Stories",
+    "subtitle": "Explore the rituals, traditions, and artistry behind the perfect cup.",
+    "readMore": "Read More",
+    "min": "min read"
+  }
+}
+
+
+

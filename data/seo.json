@@ -1,0 +1,35 @@
+{
+  "/": {
+    "title": "MugVerse — Brew your moment.",
+    "description": "Designer coffee mugs for Japan, Korea, Singapore, and beyond.",
+    "ogImage": "/images/og-home.jpg"
+  },
+  "/shop": {
+    "title": "Shop — MugVerse",
+    "description": "Explore our curated collection of mugs.",
+    "ogImage": "/images/og-shop.jpg"
+  },
+  "/about": {
+    "title": "About — MugVerse",
+    "description": "Where craftsmanship meets calm design.",
+    "ogImage": "/images/og-about.jpg"
+  },
+  "/blog": {
+    "title": "Blog — MugVerse",
+    "description": "Coffee culture stories and inspiration.",
+    "ogImage": "/images/og-blog.jpg"
+  },
+  "/contact": {
+    "title": "Contact — MugVerse",
+    "description": "Reach out for wholesale or custom design inquiries.",
+    "ogImage": "/images/og-contact.jpg"
+  },
+  "productTemplate": {
+    "title": "{name} — MugVerse",
+    "description": "{description}",
+    "ogImage": "{image}"
+  }
+}
+
+
+

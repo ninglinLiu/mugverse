@@ -1,0 +1,302 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "shop": "ショップ",
+    "about": "企業情報",
+    "blog": "ブログ",
+    "contact": "お問い合わせ",
+    "language": "日本語"
+  },
+  "hero": {
+    "title": "日本の職人によるセラミックコーヒーカップ",
+    "subtitle": "京都の伝統技術と現代デザインが融合した、特別な一杯のための器。",
+    "shopNow": "今すぐ購入",
+    "exploreCollection": "コレクションを見る"
+  },
+  "filters": {
+    "material": {
+      "label": "素材",
+      "all": "すべて",
+      "Ceramic": "セラミック",
+      "Terracotta": "テラコッタ",
+      "Porcelain": "磁器",
+      "Stoneware": "ストーンウェア"
+    },
+    "color": {
+      "label": "カラー",
+      "all": "すべて",
+      "Grey": "グレー",
+      "Terracotta": "テラコッタ",
+      "White": "ホワイト",
+      "Blue": "ブルー",
+      "Green": "グリーン",
+      "Cream": "クリーム",
+      "Pink": "ピンク",
+      "Brown": "ブラウン",
+      "Indigo": "インディゴ",
+      "Orange": "オレンジ"
+    },
+    "origin": {
+      "label": "産地",
+      "all": "すべて",
+      "Japan": "日本",
+      "UAE": "アラブ首長国連邦",
+      "Korea": "韓国",
+      "Singapore": "シンガポール",
+      "Malaysia": "マレーシア",
+      "Saudi Arabia": "サウジアラビア"
+    },
+    "capacity": {
+      "label": "容量で探す",
+      "espresso": "エスプレッソ（60–100ml）",
+      "cappuccino": "カプチーノ（150–180ml）",
+      "latte": "ラテ（200–300ml）",
+      "mug": "マグ（300–450ml）",
+      "pourover": "ドリップ（200–300ml）",
+      "tumbler": "タンブラー（300–500ml）"
+    },
+    "use": {
+      "label": "用途で探す",
+      "espresso": "エスプレッソ／短い抽出",
+      "cappuccino": "カプチーノ／フォームミルク",
+      "latte": "ラテ／ミルクコーヒー",
+      "daily": "日常使い／オフィス",
+      "pourover": "ハンドドリップ／香り重視",
+      "travel": "外出携帯／保温・保冷"
+    },
+    "all": "すべて"
+  },
+  "about": {
+    "title": "企業情報",
+    "subtitle": "日本の職人によるセラミックコーヒーカップの世界へようこそ",
+    "mission": "私たちの使命",
+    "whatWeBelieve": "私たちが信じること",
+    "handcraftedExcellence": "手作りの卓越性",
+    "ourJourney": "私たちの歩み",
+    "joinCommunity": "コミュニティに参加",
+    "exploreCollection": "コレクションを見る",
+    "values": {
+      "crossCulturalDesign": {
+        "title": "異文化デザイン",
+        "description": "東洋と西洋の美学を橋渡しし、多様な伝統を尊重しながら普遍的な美しさを感じられるマグを作り出します。"
+      },
+      "artisanPartnerships": {
+        "title": "職人との協働",
+        "description": "すべての作品は日本、韓国、シンガポール、中東の熟練職人によって制作され、本格的な職人技を保証しています。"
+      },
+      "mindfulRituals": {
+        "title": "マインドフルな儀式",
+        "description": "私たちのマグは、日常のコーヒー儀式を静寂、存在感、美しさの瞬間へと高めるためにデザインされています。"
+      },
+      "sustainableBeauty": {
+        "title": "持続可能な美しさ",
+        "description": "環境への影響を最小限に抑えながら品質を最大化する天然素材と伝統技法を使用しています。"
+      }
+    },
+    "timeline": {
+      "2020": {
+        "title": "始まり",
+        "description": "日常の器を通じてグローバルなデザイン美学を祝うビジョンを持ってシンガポールで創業しました。"
+      },
+      "2021": {
+        "title": "初コレクション",
+        "description": "日本と韓国の職人との協働を特徴とするデビューコレクションを発表しました。"
+      },
+      "2022": {
+        "title": "視野の拡大",
+        "description": "中東の熟練陶芸家と提携し、温かみのあるテラコッタと幾何学的デザインを追加しました。"
+      },
+      "2023": {
+        "title": "グローバルコミュニティ",
+        "description": "30カ国以上の顧客に到達し、世界中のデザイン愛好家のコミュニティを構築しました。"
+      }
+    },
+    "missionText": "MugVerseは、シンプルな信念から生まれました：あなたの朝のコーヒー儀式は、何か特別なものに値するということです。私たちの忙しい世界の中で、私たちはあなたに立ち止まり、その瞬間を味わい、日常の中に美しさを見つけることを促すマグを作り出します。",
+    "missionText2": "私たちは日本の侘び寂びの控えめな優雅さ、スカンジナビアのミニマリズムのクリーンなライン、中東デザインの温かく魅力的な色からインスピレーションを得ています。各マグは小さな芸術作品です—文化間の架け橋、職人技の証、そしてマインドフルネスへの招待状です。",
+    "craftsmanshipText": "各MugVerse作品は熟練職人の手から始まります。私たちは日本、韓国、シンガポール、マレーシア、UAE、サウジアラビアの陶器工房と提携しています—これらの地域は陶器の伝統で有名です。",
+    "craftsmanshipText2": "ろくろでの初期成形から最終的な釉薬の塗布まで、すべてのステップは意図と注意深さを持って行われます。結果は、単に機能的なだけでなく、何年も大切にする芸術作品であるマグです。",
+    "craftsmanshipText3": "天然素材、時代を超えた技法、そして現代的なデザイン感性が、私たちが作るすべての作品に結集しています。",
+    "communityText": "美しさ、職人技、マインドフルな生活を理解するグローバルコミュニティの一員になりましょう。"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "email": "メールアドレス",
+    "subject": "件名",
+    "message": "メッセージ",
+    "submit": "送信",
+    "follow_us": "フォローする",
+    "social_hint": "コーヒーとデザインを愛するコミュニティから、日々のインスピレーションをお届けします。"
+  },
+  "footer": {
+    "tagline": "毎日の器で、上質なひとときを。",
+    "description": "京都の職人技と現代デザインの出会い。MugVerseは日本のセラミックコーヒーカップ専門店です。",
+    "quickLinks": "クイックリンク",
+    "shopAll": "すべてのアイテム",
+    "ourStory": "ブランドストーリー",
+    "contact": "お問い合わせ",
+    "legal": "法務情報",
+    "privacyPolicy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "refunds": "返品・返金ポリシー",
+    "cookies": "クッキーポリシー",
+    "stayConnected": "ニュースレター",
+    "newsletter": "最新情報を受け取る",
+    "allRightsReserved": "All rights reserved."
+  },
+  "product": {
+    "addToCart": "カートに追加",
+    "checkoutNow": "今すぐ購入",
+    "quantity": "数量",
+    "description": "商品説明",
+    "specifications": "仕様",
+    "capacity": "容量",
+    "material": "材質",
+    "origin": "産地",
+    "useCase": "用途",
+    "color": "カラー",
+    "category": "カテゴリ",
+    "price": "価格",
+    "inStock": "在庫あり",
+    "outOfStock": "在庫切れ"
+  },
+  "shop": {
+    "title": "ショップ",
+    "subtitle": "日本の職人による手作りのセラミックコーヒーカップ",
+    "filters": "フィルター",
+    "material": "素材",
+    "color": "カラー",
+    "origin": "産地",
+    "resetFilters": "フィルターをリセット",
+    "showing": "表示中",
+    "products": "商品",
+    "product": "商品",
+    "mostPopular": "人気順",
+    "newArrivals": "新着順",
+    "priceLowHigh": "価格：安い順",
+    "priceHighLow": "価格：高い順",
+    "noProducts": "商品が見つかりませんでした",
+    "tryAdjusting": "フィルターを調整してお試しください"
+  },
+  "cart": {
+    "title": "カート",
+    "empty": "カートは空です",
+    "items": "商品",
+    "price": "価格",
+    "qty": "数量",
+    "total": "合計",
+    "remove": "削除",
+    "subtotal": "小計",
+    "shipping": "配送料",
+    "tax": "税",
+    "checkout": "ご注文手続きへ",
+    "continueShopping": "ショッピングを続ける",
+    "customer": "お客様情報",
+    "name": "お名前",
+    "phone": "電話番号",
+    "email": "メールアドレス",
+    "address": "お届け先住所",
+    "note": "ご要望（任意）",
+    "payment": "お支払い方法",
+    "placeOrder": "注文を確定する",
+    "stripe": "クレジットカード（Stripe）",
+    "paypay": "PayPay（外部決済）",
+    "pingpong": "PingPong（外部決済）",
+    "success": "ご注文を受け付けました",
+    "error": "エラーが発生しました。しばらくしてからお試しください。",
+    "processing": "処理中..."
+  },
+  "legal": {
+    "privacyPolicy": {
+      "title": "個人情報保護方針",
+      "lastUpdated": "最終更新日",
+      "sections": {
+        "dataCollection": "収集する情報",
+        "dataUsage": "利用目的",
+        "dataSharing": "共有先",
+        "dataSecurity": "安全管理措置",
+        "userRights": "お客様の権利",
+        "contactInfo": "連絡窓口"
+      }
+    },
+    "terms": {
+      "title": "利用規約",
+      "lastUpdated": "最終更新日"
+    },
+    "refunds": {
+      "title": "返品・返金ポリシー",
+      "lastUpdated": "最終更新日"
+    },
+    "cookies": {
+      "title": "クッキーポリシー",
+      "lastUpdated": "最終更新日"
+    }
+  },
+  "admin": {
+    "login": "管理ログイン",
+    "password": "パスワード",
+    "dashboard": "ダッシュボード",
+    "revenue7Days": "売上（7日）",
+    "revenue30Days": "売上（30日）",
+    "orders7Days": "注文数（7日）",
+    "aov": "平均注文額",
+    "revenueTrend": "売上推移（30日）",
+    "topProducts": "人気商品 Top 5",
+    "recentOrders": "最新20件の注文",
+    "logout": "ログアウト",
+    "orderId": "注文ID",
+    "amount": "金額",
+    "status": "ステータス",
+    "date": "日時",
+    "customer": "お客様",
+    "viewDetails": "詳細を見る"
+  },
+  "cookieConsent": {
+    "title": "クッキー使用について",
+    "message": "当サイトでは、体験向上のためクッキーを使用します。解析用クッキーの使用に同意しますか？",
+    "essentialsOnly": "必須のみ",
+    "acceptAll": "すべて許可",
+    "manageSettings": "設定を管理"
+  },
+  "checkout": {
+    "paymentMethod": "お支払い方法",
+    "creditCard": "クレジットカード（Stripe）",
+    "creditCardDesc": "Visa、Mastercard、JCB対応",
+    "paypay": "PayPay（外部決済）",
+    "paypayDesc": "PayPayアプリで簡単決済",
+    "pingpong": "PingPong（外部決済）",
+    "pingpongDesc": "PingPongアプリで簡単決済",
+    "processing": "処理中...",
+    "success": "決済が完了しました",
+    "error": "決済に失敗しました",
+    "pending": "支払い待ち",
+    "paid": "支払い完了",
+    "cancelled": "キャンセル"
+  },
+  "blog": {
+    "title": "ブログ",
+    "subtitle": "コーヒー文化とデザインのストーリー",
+    "readMore": "続きを読む",
+    "relatedPosts": "関連記事",
+    "backToBlog": "ブログ一覧に戻る",
+    "publishedOn": "公開日",
+    "by": "著者"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "retry": "再試行",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "close": "閉じる",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び順",
+    "viewAll": "すべて見る",
+    "learnMore": "詳しく見る",
+    "backToHome": "ホームに戻る",
+    "pageNotFound": "ページが見つかりません",
+    "goBack": "戻る"
+  }
+}

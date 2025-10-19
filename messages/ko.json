@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "home": "홈",
+    "shop": "쇼핑",
+    "about": "소개",
+    "blog": "블로그",
+    "contact": "문의"
+  },
+  "hero": {
+    "title": "당신의 순간을 만드세요",
+    "subtitle": "전 세계 미학에서 영감을 받은 디자이너 머그. 의도를 가지고 수작업으로 제작됩니다.",
+    "shopNow": "지금 쇼핑하기",
+    "exploreCollection": "컬렉션 둘러보기"
+  },
+  "footer": {
+    "allRightsReserved": "모든 권리 보유.",
+    "tagline": "당신의 순간을 만드세요.",
+    "description": "전 세계 미학에서 영감을 받은 디자이너 머그.",
+    "quickLinks": "빠른 링크",
+    "shopAll": "모두 보기",
+    "ourStory": "우리의 이야기",
+    "customerService": "고객 서비스",
+    "shippingInfo": "배송 정보",
+    "returns": "반품",
+    "faq": "자주 묻는 질문",
+    "stayConnected": "연결 유지",
+    "newsletter": "업데이트와 영감을 받기 위해 커뮤니티에 참여하세요."
+  },
+  "shop": {
+    "title": "모든 머그",
+    "subtitle": "전 세계 디자이너 머그의 전체 컬렉션을 둘러보세요.",
+    "filters": "필터",
+    "material": "재질",
+    "color": "색상",
+    "origin": "원산지",
+    "resetFilters": "필터 초기화",
+    "showing": "표시 중",
+    "products": "제품",
+    "product": "제품",
+    "sortBy": "정렬",
+    "mostPopular": "인기순",
+    "newArrivals": "신상품순",
+    "priceLowHigh": "가격: 낮은순",
+    "priceHighLow": "가격: 높은순",
+    "noProducts": "제품을 찾을 수 없습니다",
+    "tryAdjusting": "필터를 조정해 보세요"
+  },
+  "product": {
+    "madeIn": "원산지",
+    "newArrival": "신상품",
+    "specifications": "사양",
+    "material": "재질",
+    "capacity": "용량",
+    "color": "색상",
+    "quantity": "수량",
+    "addToCart": "장바구니에 추가",
+    "checkoutNow": "지금 결제",
+    "freeShipping": "무료 배송",
+    "ordersOver": "50달러 이상 주문 시",
+    "securePayment": "안전한 결제",
+    "protected": "100% 보호",
+    "easyReturns": "쉬운 반품",
+    "dayPolicy": "30일 정책",
+    "youMayLike": "추천 제품"
+  },
+  "about": {
+    "title": "우리의 이야기",
+    "subtitle": "커피의 예술과 다문화 디자인의 아름다움을 기념합니다",
+    "mission": "당신의 순간을 만드세요",
+    "whatWeBelieve": "우리의 신념",
+    "handcraftedExcellence": "수작업의 우수성",
+    "ourJourney": "우리의 여정",
+    "joinCommunity": "커뮤니티 가입",
+    "exploreCollection": "컬렉션 둘러보기"
+  },
+  "contact": {
+    "title": "문의하기",
+    "subtitle": "궁금한 점이나 컬렉션에 대해 더 알고 싶으신가요? 연락 주시기 바랍니다.",
+    "sendMessage": "메시지 보내기",
+    "name": "이름",
+    "email": "이메일",
+    "subject": "제목",
+    "message": "메시지",
+    "send": "보내기",
+    "thankYou": "감사합니다!",
+    "getBack": "곧 연락드리겠습니다.",
+    "contactInfo": "연락처 정보",
+    "headquarters": "본사",
+    "followUs": "팔로우하기",
+    "businessHours": "영업 시간"
+  },
+  "blog": {
+    "title": "커피 문화 이야기",
+    "subtitle": "완벽한 한 잔 뒤에 숨겨진 의식, 전통, 예술을 탐험하세요.",
+    "readMore": "더 읽기",
+    "min": "분"
+  }
+}
+
+
+
